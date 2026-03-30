@@ -1,0 +1,56 @@
+name: Photopilot
+options:
+  minimumXcodeGenVersion: 2.38.0
+settings:
+  base:
+    DEVELOPMENT_TEAM: B79NG6JX9A
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+    SWIFT_VERSION: 5.0
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_EMIT_LOC_STRINGS: YES
+    SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY: YES
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY[sdk=iphoneos*]: Apple Development
+    TARGETED_DEVICE_FAMILY: "1"
+    PRODUCT_BUNDLE_IDENTIFIER: yunuskaynarpinar.PhotoPilot
+    MARKETING_VERSION: 1.0
+    CURRENT_PROJECT_VERSION: 1
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: PhotoPilot
+    INFOPLIST_KEY_NSPhotoLibraryUsageDescription: PhotoPilot needs access to your photo library so you can review screenshots and large videos on device.
+    INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: PhotoPilot needs permission to modify your photo library when you choose to delete reviewed items.
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    STRING_CATALOG_GENERATE_SYMBOLS: YES
+targets:
+  PhotoPilot:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: PhotoPilot
+      - path: PhotoPilot/Presentation
+    settings:
+      base:
+        PRODUCT_NAME: PhotoPilot
+    scheme:
+      testTargets:
+        - PhotoPilotTests
+  PhotoPilotTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: PhotoPilotTests
+    dependencies:
+      - target: PhotoPilot
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: yunuskaynarpinar.PhotoPilotTests
+        GENERATE_INFOPLIST_FILE: YES
