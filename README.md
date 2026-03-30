@@ -1,0 +1,2 @@
+# Photopilot
+screenshot-similar
